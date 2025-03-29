@@ -67,7 +67,7 @@ Before deciding which tasks will be taken in each iteration, define the criteria
 
 * The Project will use the following when prioritizing a task: Urgent, High, Normal, Low.
 
-**Definition of Work in Progress Limit (WIP) : **
+**Definition of Work in Progress Limit (WIP)**
 
 A maximum number of simultaneously running tasks is set to avoid overload.
 
@@ -95,7 +95,7 @@ The following columns will be used for the continuous workflow:
 * Blocked: Tasks that are blocked or can not be performed due to some technical impediment or dependency between tasks.
 * Done: Finally the tasks that were successfully completed.
 
-Pull System Application 
+**Pull System Application **
 
 The developer will take the available tasks on the board when they are ready to work on them, which means that they will not depend on a Scrum Master or team lead to assign the tasks.
 
@@ -103,7 +103,7 @@ The developer will take the available tasks on the board when they are ready to 
 
 Instead of waiting until the end of a sprint, what you will do is adopt an approach where you deliver features continuously as you complete them, since you can release each milestone as it is completed.
 
-**Define Minimum Viable Tasks **
+**Define Minimum Viable Tasks**
 
 To ensure that deliveries are fast and continuous, you will break large tasks into small, manageable units (such as development tasks for a specific component or part of a feature).
 
@@ -112,6 +112,27 @@ To ensure that deliveries are fast and continuous, you will break large tasks in
 * The finish each task individually.
 
 * Deliver immediately after completing each task.
+
+**Definition of Ready (DoR) and Definition of Done (DoD)**
+
+**Definition of Ready (DoR)**
+
+Before a task can begin, it must meet the following criteria:
+* Clear description: The task must be well defined, including its purpose and expected outcome.
+* Acceptance criteria: There must be a list of conditions that validate that the task fulfills its purpose.
+* Resolved dependencies: If the task depends on another task, that dependency should be completed or there should be a clear plan to handle it.
+* Priority established: The task must be prioritized in the backlog to know if it is urgent or can wait.
+* Estimate assigned: The task should have a number of Story Points assigned to it to measure its effort.
+* Design/Specifications ready (if applicable): If the task requires UI/UX design or technical documentation, these must be ready.
+
+**Definition of Done (DoD)**
+
+A task is only considered completed when it meets the following:
+* Completed code: All functionality is implemented and ready for review.
+* Unit tests performed: Basic tests have been run to ensure that the functionality does not break anything.
+* Reviewed and documented code: There are no visible bugs, the code is clean and well documented for future modifications.
+* Meets acceptance criteria: All task requirements are validated.
+* Validated UI/UX (if applicable): If it affects the interface, it must have been reviewed to meet the expected design.
 
 ## Review and Optimization Phase
 
