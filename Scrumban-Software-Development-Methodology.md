@@ -19,7 +19,8 @@ The product backlog is a prioritized list of features, enhancements and requirem
 * User Registration
 * Assignment of Roles
 * Application to become a journalist
-* Review and Approval of journalists with IA
+* Review of the application of journalists with IA
+* Approbation of the application with IA
 
 **Journalists' channels**
 
