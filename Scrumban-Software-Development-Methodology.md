@@ -48,7 +48,7 @@ The product backlog is a prioritized list of features, enhancements and requirem
 **Post comments**
 
 * Commenting on news in journalists' channels
-* Comment moderation
+* Comment moderation (black list)
 
 ## Just In Time Prioritization (JIT)
 
