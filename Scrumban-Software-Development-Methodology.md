@@ -1,5 +1,60 @@
 #  Planning Phase
 
+
+## Functional Requirements (What the application does)
+
+**User and role management**
+
+* User registration.
+* Assignment of roles (reader, journalist, administrator).
+* Application to become a journalist.
+* AI-assisted review of journalist applications.
+* Automatic AI approval of journalist applications.
+* Manual approval of applications by Administrators.
+
+**Journalist channels**
+
+* Creation of journalist channels
+* Monitoring of journalist channels by users.
+
+**News from journalists **
+
+* Creation of news by journalists.
+* Validation of journalistic content with AI (ethical verification).
+* Tracking of publication views.
+* News removal by journalists.
+
+**News recommendations and news search **
+
+* Generation of personalized news recommendations with AI.
+* Intelligent news search.
+* Filtering of news and channels according to categories or approaches.
+
+**Metrics and analysis**
+
+* Visualization of news statistics with the help of AI.
+* Trend detection in post comments using AI
+
+**Post comments**
+
+* Comments on journalists' channel.
+* Comment moderation (with blacklist for offensive words).
+
+**Non-Functional Requirements (What the application should look like)**
+
+**Security**
+
+* Data security
+* Role-based access control
+* Endpoint protection
+
+**Architecture and Design**
+
+* Modern web application architecture (client-server, possibly microservices).
+* Efficient and scalable database design.
+* Mockups of the application for early visualization of the interface.
+
+
 ## Creation of the Product Backlog
 
 In Scrumban, the backlog is not managed with closed sprints, but is fluid. A “Replenishment” rule is used where new tasks are added to the backlog according to the team's capacity.
