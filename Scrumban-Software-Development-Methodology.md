@@ -17,14 +17,14 @@
 * Creation of journalist channels
 * Monitoring of journalist channels by users.
 
-**News from journalists **
+**News from journalists**
 
 * Creation of news by journalists.
 * Validation of journalistic content with AI (ethical verification).
 * Tracking of publication views.
 * News removal by journalists.
 
-**News recommendations and news search **
+**News recommendations and news search**
 
 * Generation of personalized news recommendations with AI.
 * Intelligent news search.
@@ -40,7 +40,7 @@
 * Comments on journalists' channel.
 * Comment moderation (with blacklist for offensive words).
 
-**Non-Functional Requirements (What the application should look like)**
+## Non-Functional Requirements (What the application should look like)
 
 **Security**
 
