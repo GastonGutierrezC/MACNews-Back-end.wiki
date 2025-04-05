@@ -169,6 +169,24 @@ To ensure that deliveries are fast and continuous, you will break large tasks in
 
 * Deliver immediately after completing each task.
 
+**Velocity**
+
+When defining User Stories:
+
+
+Tee decide to use Story Points, assign points to each task according to its complexity:
+
+* 1: Very simple or small task, without much complexity.
+
+* 2: Small task, but requires a little more work or has a light complexity.
+
+* 3: Medium complexity task, which involves more steps or integration with other parts of the system.
+
+* 5: Relatively complex task, which involves design, testing and more interaction with other modules or services. 
+
+* 8: Large or complex task, likely to require multiple steps, detailed design and extensive testing. 
+
+
 **Definition of Ready (DoR) and Definition of Done (DoD)**
 
 **Definition of Ready (DoR)**
@@ -194,55 +212,31 @@ A task is only considered completed when it meets the following:
 
 **Weekly Progress Review**
 
-At the end of each week check in with the Tutor to see and review completed tasks and those in progress. Evaluate if any task is stuck or not flowing as it should. With the objective of receiving feedback from the tutor on the development of the application.
+At the end of each week, perform user stories of completed and in-progress tasks. Evaluate if any task is stuck or not flowing as it should. In order to evaluate the progress and then update the backlog if needed, to prioritize tasks, if any task is blocked or does not make sense, reorganize the backlog.
 
-**Backlog Update**
+**Meetings with the Stakeholder**
 
-When reviewing the workflow, also check your backlog to make sure it is up to date and that priorities have not changed. If any task is blocked or does not make sense, reorganize the backlog.
+Meetings with the Stakeholder who is my client at the end of each Sprint in order to evaluate the progress of the product and receive recommendations of the functionalities and views of the product that were achieved and receive the client's recommendations.
 
 **Use of metrics**
 
 **Cycle Time Application**
 
-Define Task States:
+The Cycle Time measures how long a task takes from the time you start working on it until it is finished.
 
-* Starts when you start working on a task.
-
-* Ends when the task is completely ready (in production or delivered).
-
-**Measuring Cycle Time**
-
-The github tool will be used to measure the time it takes from when a task enters the “In Progress” status until it moves to “Done”.
+* It starts counting when a task enters the “In Progress” column.
+* It stops when the task enters “Done”.
+* It is used to analyze the actual speed of task execution and detect bottlenecks.
 
 **Sprint Metrics Application**
 
-**Velocity**
+It is the set of metrics that are applied during a sprint (work period in Scrum) to measure team performance.
 
-When defining User Stories:
+Metric What it measures
 
-
-Tee decide to use Story Points, assign points to each task according to its complexity:
-
-* 1: Very simple or small task, without much complexity.
-
-* 2: Small task, but requires a little more work or has a light complexity.
-
-* 3: Medium complexity task, which involves more steps or integration with other parts of the system.
-
-* 5: Relatively complex task, which involves design, testing and more interaction with other modules or services. 
-
-* 8: Large or complex task, likely to require multiple steps, detailed design and extensive testing. 
-
-
-**Measure your Velocity**
-
-At the end of each cycle (every 2 weeks), add up the points of all completed user stories and that will be the Velocity.
-
-This will give an idea of how many points or tasks you can realistically handle within a given period.
-
-
-**Adjust your Planning**
-
-Using the Velocity will allow you to better plan your tasks and work over the next few weeks.
-
+* Velocity:  How many story points were completed in the sprint.
+* Burndown Chart:  Shows how much work remains to be done day by day.
+* Burnup Chart:  Shows how much work has been completed in total.
+* Defect Density:  Number of bugs per unit of functionality.
+* Escaped Defects:  Errors found after the sprint.
 
