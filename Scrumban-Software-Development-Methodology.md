@@ -151,7 +151,7 @@ The following columns will be used for the continuous workflow:
 * Blocked: Tasks that are blocked or can not be performed due to some technical impediment or dependency between tasks.
 * Done: Finally the tasks that were successfully completed.
 
-**Pull System Application **
+**Pull System Application**
 
 The developer will take the available tasks on the board when they are ready to work on them, which means that they will not depend on a Scrum Master or team lead to assign the tasks.
 
@@ -209,6 +209,22 @@ A task is only considered completed when it meets the following:
 * Validated UI/UX (if applicable): If it affects the interface, it must have been reviewed to meet the expected design.
 
 ## Review and Optimization Phase
+
+**Document daily progress **
+
+You plan to document everything you work on daily by answering the questions:
+
+> What did I do ? 
+
+> what am I going to do ?
+
+> and Is something blocking me ?
+
+* See how far I have progressed in a week or month.
+* It helps me to identify delays or blocks in time.
+* It will make it easier for me to look back and evaluate my productivity.
+* It helps me build better work habits.
+* See if I'm making the right progress (not just working hard, but making good progress).
 
 **Weekly Progress Review**
 
