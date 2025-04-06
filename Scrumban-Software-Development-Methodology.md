@@ -210,7 +210,7 @@ A task is only considered completed when it meets the following:
 
 ## Review and Optimization Phase
 
-**Document daily progress **
+**Document daily progress**
 
 You plan to document everything you work on daily by answering the questions:
 
