@@ -21,7 +21,25 @@
 * What will be the main functionalities to start working on.
 
 
+**Meeting on 26/03/2025**
 
+**Objective of the meeting**
+
+* We show the mock-ups of the application and to be able to show how the final product will look like.
+* Collect more information about the client and how it works.
+
+**Key points discussed at the meeting**
+
+* The mock ups were shown with all the views that this would have, in addition to presenting the colors of the application and the official logo of the application.
+* We showed the flow of interactions that will have by the readers and the users in the application
+* We also showed the places where it will be integrated and find the functionality of artificial intelligence
+* We also asked questions to the client about how he manages and works at the time of making his pot cast of news that he performs as his method of work and the main features that will favor him of the application.
+* The client requested to see the possibility of increasing two extra features, that each news item has a summary that can be read by the AI, in order to provide the possibility to help users to see if the news is interesting. 
+
+**Items agreed to be carried out for the next meeting**
+
+* Make changes suggested by the client such as changing the logo, provide more types of filtering such as channels or news.
+* Analyze the possibility of adding the new functionality of generating a summary for the AI and that this can be read by it for the users. Once analyzed let the client know if this functionality is viable or not.
 
 
 
