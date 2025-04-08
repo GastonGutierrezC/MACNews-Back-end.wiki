@@ -122,124 +122,214 @@ Define what are my main artificial intelligences and what should be their core f
 
 Is something blocking me?
 
+no blockages in my work
 
 **21/03/2025**
 
 What did I do yesterday?
 
+I continue to work on the flows, I have already finished two of them of the news and recommendations for the readers.
+
 What am I going to do?
 
+I will move forward with the other flows that I still need to do as it would be the metrics and the review for Mr. journalist to be evaluated with the ia
+
 Is something blocking me?
+
+no blockage in my work.
 
 **22/03/2025**
 
 What did I do yesterday?
 
+I have finished making the flows of each ia considering its use in the database and the architecture
+
 What am I going to do?
 
+I will start to see what will be my first tasks and to set up my backlog
+
 Is something blocking me?
+
+no blockage in my work.
 
 **24/03/2025**
 
 What did I do yesterday?
 
+I started to create the back end project by configuring the docker for the database and configuring the project for the use of Nest js
+
 What am I going to do?
 
+I will start working on the creation of the user table and its functionalities 
+
 Is something blocking me?
+
+no blockage in my work.
 
 **25/03/2025**
 
 What did I do yesterday?
 
+Work on the CRUD of journalists with the creation of their table in the database 
+
 What am I going to do?
 
+I will start working on the application form to become a journalist, 
+
 Is something blocking me?
+
+no blockage in my work.
 
 **26/03/2025**
 
 What did I do yesterday?
 
+I finished to realize the functionalities of the form for the application of being a journalist
+
 What am I going to do?
 
+Update the database related entity as I found some possible improvements
+
 Is something blocking me?
+
+no blockage in my work
 
 **27/03/2025**
 
 What did I do yesterday?
 
+I started to make the functions and the database of journalists
+
 What am I going to do?
 
+I will start to make validations such as whether or not the application forms must be approved to be a journalist
+
 Is something blocking me?
+
+no blockage in my work.
 
 **28/03/2025**
 
 What did I do yesterday?
 
+I finished with all the functionalities to become a journalist.
+
 What am I going to do?
 
+I will continue to work with creating the channel for the journalist that was approved
+
 Is something blocking me?
+
+no blockage in my work.
 
 **29/03/2025**
 
 What did I do yesterday?
 
+I started to work on the CRUD to publish the news with the necessary validations, still no AI will be implemented here
+
 What am I going to do?
 
+I will start working on the channel tracking table by users.
+
 Is something blocking me?
+
+no blockage in my work.
 
 **30/03/2025**
 
 What did I do yesterday?
 
+I finished the implementation of the channel tracking in the back end with the necessary functionality.
+
 What am I going to do?
 
+I will start working on the CRUD for the comments post which will have the journalists
+
 Is something blocking me?
+
+no blocking in my work.
 
 **31/03/2025**
 
 What did I do yesterday?
 
+I started looking into how to implement artificial intelligence for news review with n8n.
+
 What am I going to do?
 
+I'm still looking into its configuration and how to install it on my computer.
+
 Is something blocking me?
+
+I couldn't find a place that would give me a free PVS to upload the application.
 
 **01/04/2025**
 
 What did I do yesterday?
 
+I was able to install it on my computer easily and started seeing how it works.
+
 What am I going to do?
 
+I started implementing the news review with my AI agent.
+
 Is something blocking me?
+
+No issues at work.
 
 **02/04/2025**
 
 What did I do yesterday?
 
+I started integrating the agent with my back-end code.
+
 What am I going to do?
 
+I'll run tests to see and corroborate my AI agent's reviews.
+
 Is something blocking me?
+
+No blockages in my work.
 
 **03/04/2025**
 
 What did I do yesterday?
 
+I started performing the CRUD for saving user searches so they can be used later in recommendations.
+
 What am I going to do?
 
+I'll create the necessary tables and move on to the next task.
+
 Is something blocking me?
+
+No blockages in my work.
 
 **04/04/2025**
 
 What did I do yesterday?
 
+I finished creating the features to save user searches.
+
 What am I going to do?
 
+I'll start working on the features for user visits when viewing a news story.
+
 Is something blocking me?
+
+No blocks in my work.
 
 **05/04/2025**
 
 What did I do yesterday?
 
+I finished creating the tables and saving the user views for a news item.
+
 What am I going to do?
+
+I'll start looking at which tasks are prioritized now in the next Sprints.
 
 Is something blocking me?
 
+No blockages in my work.
