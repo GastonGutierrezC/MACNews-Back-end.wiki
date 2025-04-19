@@ -1,7 +1,6 @@
 Sprit 1 
 
 Velocidad: Cuántos puntos de historia se completaron en el sprint.
-![Screenshot from 2025-04-19 02-30-02](https://github.com/user-attachments/assets/634dc27a-1ef8-404b-a6bf-d9cb2a24b9f7)
 ![Screenshot from 2025-04-19 02-48-13](https://github.com/user-attachments/assets/4c1833da-c7e1-4823-a482-74eae479455a)
 
 Se termino 10 puntos
@@ -9,7 +8,7 @@ Se termino 10 puntos
 
 Gráfico Burndown
 
-![Screenshot from 2025-04-19 02-34-11](https://github.com/user-attachments/assets/edcf370d-4e20-40f2-9f0f-2047a806d689)
+![Screenshot from 2025-04-19 02-30-02](https://github.com/user-attachments/assets/634dc27a-1ef8-404b-a6bf-d9cb2a24b9f7)
 
 Se muestra el trabajo que se fue trabajando Dia tras Dia durante el Sprint 
 
@@ -36,14 +35,13 @@ Sprint 2
 
 Velocidad: Cuántos puntos de historia se completaron en el sprint.
 
-![Screenshot from 2025-04-19 02-30-26](https://github.com/user-attachments/assets/107fbea8-cd42-4b0a-9fee-f969ef851d11)
 ![Screenshot from 2025-04-19 02-48-21](https://github.com/user-attachments/assets/eafc5295-9094-4c98-99a5-4db75849b3df)
 
 Se logro terminar 21 puntos
 
 Gráfico Burndown:
 
-![Screenshot from 2025-04-19 02-34-32](https://github.com/user-attachments/assets/301906da-87a4-478b-ba61-dbd7b21b412d)
+![Screenshot from 2025-04-19 02-30-26](https://github.com/user-attachments/assets/107fbea8-cd42-4b0a-9fee-f969ef851d11)
 
 Estas son las tareas que se fueron trabajando diariamente durante el Sprint
 
