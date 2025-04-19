@@ -68,14 +68,14 @@ No se encontro ningun Bug fuera del Sprint
 Sprint 3 
 
 Velocidad: 
+![Screenshot from 2025-04-19 02-48-28](https://github.com/user-attachments/assets/fa19d25a-b40c-473d-af16-e720d4638139)
 
-![Screenshot from 2025-04-19 02-31-03](https://github.com/user-attachments/assets/95221e4d-94cf-4ab3-bd16-29cc027876ff)
 
 Se logro terminar 25 puntos
 
 Gráfico Burndown: 
 
-![Screenshot from 2025-04-19 02-36-02](https://github.com/user-attachments/assets/dfc184fd-b2fa-4780-ac55-b2319c1564f9)
+![Screenshot from 2025-04-19 02-31-03](https://github.com/user-attachments/assets/95221e4d-94cf-4ab3-bd16-29cc027876ff)
 
 Las tareas que se terminaron por dia
 
