@@ -353,770 +353,476 @@ No blockages in my work.
 
 What did I do yesterday?
 
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
+I was continue doing my flow of the intelligent agent of recommendations
 
 What am I going to do?
 
-
+I will finish the improve of mock-ups 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**09/04/2025**
 
 What did I do yesterday?
 
-
+I finish the flow of the intelligent agent of recommendations and 
+the  improve of mock-ups 
 
 What am I going to do?
 
-
+I will start to work the flow of the review of the journalist applications by the intelligent agent 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**10/04/2025**
 
 What did I do yesterday?
 
-
+I finish the flow of the review of the journalist applications by the intelligent agent 
 
 What am I going to do?
 
-
+I will star on the flow of the metrics about the post of comments 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**11/04/2025**
 
 What did I do yesterday?
 
-
+I star doing the home page of my application and 
+finish the flow of metrics
 
 What am I going to do?
 
-
+I will continue and finish the home page , whir the header and footer 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**12/04/2025**
 
 What did I do yesterday?
 
-
+I finish the home page of my application
 
 What am I going to do?
 
-
+I will see how can i connect my intelligent agent on my back end application 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**14/04/2025**
 
 What did I do yesterday?
 
-
+I was doing with the log in and sing in on my frond end
 
 What am I going to do?
 
-
+I will continue on the sing up and save the context of my user 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**15/04/2025**
 
 What did I do yesterday?
 
-
+I finish the configuration of save the user data in the context of my application 
 
 What am I going to do?
 
-
+I will start doing the perfil of the user 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**16/04/2025**
 
 What did I do yesterday?
 
-
+I started doing the view of the news on the home page
 
 What am I going to do?
 
-
+I will continue working on that and see the connection from the back end
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**17/04/2025**
 
 What did I do yesterday?
 
-
+I was doing the update the endpoint for to get a best information of the user 
 
 What am I going to do?
 
-
+I will start with the connection whit the back end and get the recommendation from the intelligent agent 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**18/04/2025**
 
 What did I do yesterday?
 
-
+I started with the recommendation for the user, and see the news 
 
 What am I going to do?
 
-
+I continue doing the recommendation with the user , and see a single news information
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**19/04/2025**
 
 What did I do yesterday?
 
-
+I finis the personal recommendation from the frond end , whet the user is log in on the application 
 
 What am I going to do?
 
-
+I will doing the last details for the recommendation for the user 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**21/04/2025**
 
 What did I do yesterday?
 
-
+I started whit the configuration for to made the configuration for the tool of n8n for to have a https domain
 
 What am I going to do?
 
-
+i will continue for the configuration with n8n for to have a https domain 
 
 Is something blocking me?
 
+All the information that i see, show that i need a Private Wed Server 
 
-**05/04/2025**
+**22/04/2025**
 
 What did I do yesterday?
 
-
+I was continuing with my investigation of a form for to have a https domain 
 
 What am I going to do?
 
-
+I will see if ngrok configuration is fine for to have a https domain 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**23/04/2025**
 
 What did I do yesterday?
 
-
+I was stared with the configuration of ngrok whit the docker of my n8n
 
 What am I going to do?
 
-
+I will finished whit this configuration and have the https of n8n
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**24/04/2025**
 
 What did I do yesterday?
 
-
+I finish with the configuration for to have a https 
 
 What am I going to do?
 
-
+i will start with the research of Shadcn/ui  and see how working the components 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**25/04/2025**
 
 What did I do yesterday?
 
-
+I started with the integration of Shadcn/ui on the frond end 
 
 What am I going to do?
 
-
+I will update the component that i have at the moment for to use Shadcn/ui
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**26/04/2025**
 
 What did I do yesterday?
 
-
+I was continuation with the update the component that i have at the moment for to use Shadcn/ui
 
 What am I going to do?
 
-
+i will finished with the integration and the configuration
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**28/04/2025**
 
 What did I do yesterday?
 
-
+I was stared with the configuration of to endpoints for  the news for to have a pagination 
 
 What am I going to do?
 
-
+I will create a button for to show that pagination on the frond end
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**29/04/2025**
 
 What did I do yesterday?
 
-
+i finished the  pagination for to show the news on the frond end
 
 What am I going to do?
 
-
+I will see how to improve the flow for to review the journalist form 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**30/04/2025**
 
 What did I do yesterday?
 
-
+I was doing the improve and update for the flow of to check the journalist form 
 
 What am I going to do?
 
-
+I will do the view of the journalist form on the frond end
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**01/05/2025**
 
 What did I do yesterday?
 
-
+i was doing the view of the journalist form on the frond end
 
 What am I going to do?
 
-
+i will continue working about the view of the journalist form on the frond end
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work.
+
+**02/05/2025**
 
 What did I do yesterday?
 
-
+i was doing the view of the journalist form on the frond end
 
 What am I going to do?
 
-
+i will continue working about the view of the journalist form on the frond end
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work
+
+**03/05/2025**
 
 What did I do yesterday?
 
-
+i finished the journalist form on the frond end
 
 What am I going to do?
 
-
+i will update the documentation of my sprint and work
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work
+
+**05/05/2025**
 
 What did I do yesterday?
 
-
+I stared with the view for to edit the data of the user on my frond end 
 
 What am I going to do?
 
-
+I am continue working on the view for to edit the data of the user
 
 Is something blocking me?
 
-**05/04/2025**
+The context do not update with the new user data
+
+**06/05/2025**
 
 What did I do yesterday?
 
-
+I was try to update the context of the user on the frond end 
 
 What am I going to do?
 
-
+I will finish the view and concretely update for the context
 
 Is something blocking me?
 
+No blockages in my work
 
-**05/04/2025**
+**07/05/2025**
 
 What did I do yesterday?
 
-
+I was investigate and doing a review about the possible tools for to made a intelligent search 
 
 What am I going to do?
 
-
+I will try see and investigate the configuration for to use the Elasticsearch
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work
+
+**08/05/2025**
 
 What did I do yesterday?
 
-
+I was doing the necessary review about Elasticsearch
 
 What am I going to do?
 
-
+I will start with the configuration of Elasticsearch
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work
+
+**09/05/2025**
 
 What did I do yesterday?
 
-
+I stared the configuration and the necessary function of the Elasticsearch
 
 What am I going to do?
 
-
+I will start working on the connection with my back end and the Elasticsearch server 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work
+
+**10/05/2025**
 
 What did I do yesterday?
 
-
+I was doing the connection and functionality of the search bar on my frond end 
 
 What am I going to do?
 
-
+I will finish the functionality of the search bar on the header  
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work
+
+**12/05/2025**
 
 What did I do yesterday?
 
-
+I was started doing the necessary filters for the category and specialists of news
 
 What am I going to do?
 
-
+I will continue doing the necessary endpoints for the filters 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work
+
+**13/05/2025**
 
 What did I do yesterday?
 
-
+I will finis the endpoints for the filters 
 
 What am I going to do?
 
-
+I will start for to show the filters buttons and functionality on the frond end 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work
+
+**14/05/2025**
 
 What did I do yesterday?
 
-
+I finished the connection and functionality of the filters buttons 
 
 What am I going to do?
 
-
+I will start for to see the new flow and functionality of the recommendations for the users 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work
+
+**15/05/2025**
 
 What did I do yesterday?
 
-
+I was doing the update of the flow on my agent IA about the recommendations 
 
 What am I going to do?
 
-
+I will add the new table of the recommendations for the user and update that for the users 
 
 Is something blocking me?
 
-**05/04/2025**
+No blockages in my work
+
+**16/05/2025**
 
 What did I do yesterday?
 
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
+I was continue doing the connection whit my agent IA and the new table on my back end endpoint 
 
 What am I going to do?
 
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
+I will made the change for the connection of my recommendations endpoint 
 
 Is something blocking me?
 
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
-
-**05/04/2025**
-
-What did I do yesterday?
-
-
-
-What am I going to do?
-
-
-
-Is something blocking me?
+No blockages in my work
