@@ -333,3 +333,790 @@ I'll start looking at which tasks are prioritized now in the next Sprints.
 Is something blocking me?
 
 No blockages in my work.
+
+
+**07/04/2025**
+
+What did I do yesterday?
+
+I stared working on the flow of the intelligent agent of recommendations  
+
+What am I going to do?
+
+I will continue working on that and i will start  with a improve of mock-ups 
+
+Is something blocking me?
+
+No blockages in my work.
+
+**08/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
+
+**05/04/2025**
+
+What did I do yesterday?
+
+
+
+What am I going to do?
+
+
+
+Is something blocking me?
