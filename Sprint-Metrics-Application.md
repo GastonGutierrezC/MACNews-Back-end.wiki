@@ -1,4 +1,4 @@
-Sprit 1 
+**Sprit 1 **
 
 Velocidad: Cuántos puntos de historia se completaron en el sprint.
 ![Screenshot from 2025-04-19 02-48-13](https://github.com/user-attachments/assets/4c1833da-c7e1-4823-a482-74eae479455a)
@@ -31,7 +31,7 @@ No Se encontro ningun error despues del Sprint, solo recomendaciones de mejorar 
 a las vistas en los mock ups  
 
 
-Sprint 2 
+**Sprint 2 **
 
 Velocidad: Cuántos puntos de historia se completaron en el sprint.
 
@@ -65,7 +65,7 @@ Defectos escapados:
 No se encontro ningun Bug fuera del Sprint 
 
 
-Sprint 3 
+**Sprint 3 **
 
 Velocidad: 
 ![Screenshot from 2025-04-19 02-48-28](https://github.com/user-attachments/assets/fa19d25a-b40c-473d-af16-e720d4638139)
