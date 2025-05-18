@@ -1,4 +1,4 @@
-**Sprit 1 **
+**Sprit 1**
 
 Velocidad: Cuántos puntos de historia se completaron en el sprint.
 ![Screenshot from 2025-04-19 02-48-13](https://github.com/user-attachments/assets/4c1833da-c7e1-4823-a482-74eae479455a)
