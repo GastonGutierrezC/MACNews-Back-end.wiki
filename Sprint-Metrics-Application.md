@@ -122,3 +122,28 @@ Defect density:
 
 No bugs were found during this sprint.
 
+**Sprint 5**
+
+Velocity: How many story points were completed in the sprint.
+
+![Screenshot from 2025-05-18 15-28-19](https://github.com/user-attachments/assets/76b90fec-8212-446b-afae-610738f565de)
+
+I managed to finish 20 points
+
+Burndown Graph:
+
+![Screenshot from 2025-05-18 15-28-33](https://github.com/user-attachments/assets/c59110d6-7af4-46ab-87d8-2ef0d2a17fe9)
+
+Tasks completed per day
+
+Burnup Graph: 
+
+![Screenshot from 2025-05-18 15-28-51](https://github.com/user-attachments/assets/56f735e3-eff0-4b45-babe-34dc00f866f6)
+
+All tasks were completed
+
+Defect density:
+
+![Screenshot from 2025-05-18 15-29-02](https://github.com/user-attachments/assets/2123dae4-b5fd-4b7f-abc4-db8fb9e9ed46)
+
+No bugs were found during this sprint.
