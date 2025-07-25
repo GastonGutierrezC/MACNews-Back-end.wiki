@@ -42,7 +42,21 @@
 * Analyze the possibility of adding the new functionality of generating a summary for the AI and that this can be read by it for the users. Once analyzed let the client know if this functionality is viable or not.
 
 
+**Meeting on June 25, 2025**
 
+**Objective of the meeting**
+* To show the progress and completed features in the web application.
+* To gather feedback on the views, color, and overall functionality.
+* To propose new features and discard some of the suggestions.
+**Key points discussed at the meeting**
+* Each and every feature in the web application was shown, both for readers and journalists.
+* The flow that each reader and journalist would have in the web application was shown.
+* The client was satisfied with each of the features and views shown in the web application.
+* The feature of generating a summary for the AI to read to users was rejected. This is because the AI would then apply its own suggestions when correcting a news item.
+* The client also pointed out that they would like an AI or a person to be responsible for verifying that each news item published is real on the channel and thus placing or marking stars on the level of credibility of a news item. 
+**Points agreed upon for the next meeting**
+* The possibility of the suggested new features will be explored and presented at the next meeting.
+* A new interface will be implemented and shown to the client in the web application to make it more modern and user-friendly. 
 
 
  
