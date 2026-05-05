@@ -285,3 +285,1223 @@ Email: pepito@gmail.com<br>Password: Gaston123!"</td><td>"1. Ingresar al link de
 </tbody>
 </table>
 
+| Funcionalidad | Creación de canales de periodistas |
+|---------------|--------------------------------------------------|
+
+<table>
+<colgroup>
+  <col style="width:4%">
+  <col style="width:10%">
+  <col style="width:10%">
+  <col style="width:10%">
+  <col style="width:12%">
+  <col style="width:12%">
+  <col style="width:36%"> <!-- PASOS más ancho -->
+  <col style="width:8%">
+  <col style="width:8%">
+  <col style="width:4%">
+</colgroup>
+<thead>
+<tr>
+<th>ID</th>
+<th>Nombre</th>
+<th>Módulo</th>
+<th>Requeirimiento Funcional</th>
+<th>Precondiciones</th>
+<th>Datos de entrada</th>
+<th>Pasos ............................................................</th>
+<th>Resultado esperado</th>
+<th>Resultado obtenido</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody>
+
+<tr><td>TC-1</td><td>Verificar creación de canal válido por periodista aprobado</td><td>Canales de periodistas</td><td>RF-07</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Usuario autenticado y aprobado como periodista"</td><td>"
+  Nombre del canal : Canal Tecnología<br>
+  Descripcion : Noticias de innovación<br>
+ Especialidades: ""Opinion"",""Interpretativo""<br>
+  Imagen del canal: Subir una imagen de la computadora"</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7. Ingresar al panel de periodista<br>
+8. Seleccionar opción ""Crear canal""<br>
+9. Colocar los datos de entrada<br>
+10. click en ""Crear canal"""</td><td>Canal creado correctamente, el periodista vera su canal creado</td><td>Una vez, creado su canal el periodista puede ver su canal</td><td>Pass</td></tr>
+
+<tr><td>TC-2</td><td>Validar que no permite crear un canal sin nombre</td><td>Canales de periodistas</td><td>RF-07</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Usuario autenticado y aprobado como periodista"</td><td>"
+  Nombre del canal : (vacio)<br>
+  Descripcion : Noticias de innovación<br>
+ Especialidades: ""Opinion"",""Interpretativo""<br>
+  Imagen del canal: Subir una imagen de la computadora"</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7. Ingresar al panel de periodista<br>
+8. Seleccionar opción ""Crear canal""<br>
+9. Colocar los datos de entrada<br>
+10. click en ""Crear canal"""</td><td>Se muestra mensaje de error: “El nombre del canal es obligatorio”</td><td>No permite crear el canal, si no escribo ningun nombvre </td><td>Pass</td></tr>
+
+<tr><td>TC-3</td><td>Validar que no se permita crear canal sin descripción</td><td>Canales de periodistas</td><td>RF-07</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Usuario autenticado y aprobado como periodista"</td><td>"
+  Nombre del canal : Noticias de innovación<br>
+  Descripcion : (vacio)<br>
+ Especialidades: ""Opinion"",""Interpretativo""<br>
+  Imagen del canal: Subir una imagen de la computadora"</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7. Ingresar al panel de periodista<br>
+8. Seleccionar opción ""Crear canal""<br>
+9. Colocar los datos de entrada<br>
+10. click en ""Crear canal"""</td><td>Mensaje de error indicando campo obligatorio</td><td>No permite crear el canal, si no escribo ninguna descripcion </td><td>Pass</td></tr>
+
+<tr><td>TC-4</td><td>Verificar límite de caracteres en el nombre del canal</td><td>Canales de periodistas</td><td>RF-07</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Usuario autenticado y aprobado como periodista"</td><td>"
+  Nombre del canal : Noticias de innovación en el periodismo de todo el mundo y el universo<br>
+  Descripcion : Noticias de innovación<br>
+ Especialidades: ""Opinion"",""Interpretativo""<br>
+  Imagen del canal: Subir una imagen de la computadora"</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7. Ingresar al panel de periodista<br>
+8. Seleccionar opción ""Crear canal""<br>
+9. Colocar los datos de entrada<br>
+10. click en ""Crear canal"""</td><td>Se rechaza el nombre y muestra mensaje de validación</td><td>Se le indica al usuario que el nombre es muy largo</td><td>Pass</td></tr>
+
+<tr><td>TC-5</td><td>Validar que un lector no pueda crear un canal</td><td>Canales de periodistas</td><td>RF-07</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Usuario autenticado y aprobado como lector"</td><td>"
+  Nombre del canal :  el periodismo<br>
+  Descripcion : Noticias de innovación<br>
+ Especialidades: ""Opinion"",""Interpretativo""<br>
+  Imagen del canal: Subir una imagen de la computadora"</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7. Ingresar al panel de periodista<br>
+8. Seleccionar opción ""Crear canal""<br>
+9. Colocar los datos de entrada<br>
+10. click en ""Crear canal"""</td><td>El sistema bloquea la acción y muestra mensaje: “No tienes permisos para crear un canal”</td><td>No le permite crear ningun canal</td><td>Pass</td></tr>
+
+<tr><td>TC-6</td><td>Verificar restricción de caracteres inválidos en el nombre</td><td>Canales de periodistas</td><td>RF-07</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Usuario autenticado y aprobado como periodista"</td><td>"
+  Nombre del canal :  el """"""""@@2<br>
+  Descripcion : Noticias de innovación<br>
+ Especialidades: ""Opinion"",""Interpretativo""<br>
+  Imagen del canal: Subir una imagen de la computadora"</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7. Ingresar al panel de periodista<br>
+8. Seleccionar opción ""Crear canal""<br>
+9. Colocar los datos de entrada<br>
+10. click en ""Crear canal"""</td><td>Se rechaza el nombre y muestra mensaje de validación</td><td>Se le indica al usuario que el nombre es solo letras</td><td>Pass</td></tr>
+
+<tr><td>TC-7</td><td>Confirmar que los datos del canal se almacenan correctamente en la BD</td><td>Canales de periodistas</td><td>RF-07</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Usuario autenticado y aprobado como periodista"</td><td>"
+  Nombre del canal :  el periodismo<br>
+  Descripcion : Noticias de innovación<br>
+ Especialidades: ""Opinion"",""Interpretativo""<br>
+  Imagen del canal: Subir una imagen de la computadora"</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7. Ingresar al panel de periodista<br>
+8. Seleccionar opción ""Crear canal""<br>
+9. Colocar los datos de entrada<br>
+10. click en ""Crear canal""<br>
+11. Consultar tabla de canales en BD"</td><td>El canal aparece registrado con todos sus datos correctos y con ID único</td><td>El canal se puede ver en la base de datos</td><td>Pass</td></tr>
+
+<tr><td>TC-8</td><td>Validar que el canal quede vinculado al periodista que lo crea</td><td>Canales de periodistas</td><td>RF-07</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Usuario autenticado y aprobado como periodista"</td><td>"
+  Nombre del canal :  el periodismo<br>
+  Descripcion : Noticias de innovación<br>
+ Especialidades: ""Opinion"",""Interpretativo""<br>
+  Imagen del canal: Subir una imagen de la computadora"</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7. Ingresar al panel de periodista<br>
+8. Seleccionar opción ""Crear canal""<br>
+9. Colocar los datos de entrada<br>
+10. click en ""Crear canal""<br>
+11. Consultar tabla de canales en BD y el del periodista"</td><td>El canal aparece vinculado al perfil del periodista creador</td><td>Si se ve la relacion del canal al periodista que lo creo en la base de datos</td><td>Pass</td></tr>
+
+</tbody>
+</table>
+
+| Funcionalidad |Seguimiento de canales de periodistas por usuarios |
+|---------------|--------------------------------------------------|
+
+<table>
+<colgroup>
+  <col style="width:4%">
+  <col style="width:10%">
+  <col style="width:10%">
+  <col style="width:10%">
+  <col style="width:12%">
+  <col style="width:12%">
+  <col style="width:36%"> <!-- PASOS más ancho -->
+  <col style="width:8%">
+  <col style="width:8%">
+  <col style="width:4%">
+</colgroup>
+<thead>
+<tr>
+<th>ID</th>
+<th>Nombre</th>
+<th>Módulo</th>
+<th>Requerimiento Funcional</th>
+<th>Precondiciones</th>
+<th>Datos de entrada</th>
+<th>Pasos ............................................................</th>
+<th>Resultado esperado</th>
+<th>Resultado obtenido</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody>
+
+<tr><td>TC-1</td><td>Validar que un usuario pueda seguir un canal correctamente</td><td>Canales de periodistas</td><td>RF-08</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Usuario autenticado"</td><td>Simplemente seleccionar un Canal</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7.Ingresar al detalle de un canal<br>
+8. Hacer clic en el botón Seguir<br>
+9. Verificar en BD si el usuario aparece como seguidor"</td><td>El botón cambia a Siguiendo y en BD el usuario aparece en la tabla de seguidores del canal</td><td>El usuario ahora puede ver entre los canales que sigue al canal que selecciono y tambien aparece en la base de datos</td><td>Pass</td></tr>
+
+<tr><td>TC-2</td><td>Validar que un usuario pueda dejar de seguir un canal correctamente</td><td>Canales de periodistas</td><td>RF-08</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Usuario autenticado"</td><td>Simplemente seleccionar un Canal</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7. Ingresar al canal que ya está siguiendo<br>
+8. Hacer clic en el botón Dejar de seguir<br>
+9. Verificar en BD si ya no está en la lista de seguidores"</td><td>El botón cambia a Seguir y en BD se elimina el registro de seguidor</td><td>El usuario deja de ver el canal en su panel de canales seguidos y en la base de datos se elimino su relacion</td><td>Pass</td></tr>
+
+<tr><td>TC-3</td><td>Validar que no se pueda seguir un canal inexistente</td><td>Canales de periodistas</td><td>RF-08</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Usuario autenticado"</td><td>Simplemente seleccionar un Canal que no existe</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7. Llamar a la acción de seguir canal con ID inexistente"</td><td>Aparece mensaje de error "Canal no encontrado"</td><td>No permite seguir ningun canal que no exista</td><td>Pass</td></tr>
+
+<tr><td>TC-4</td><td>Validar que un usuario no pueda seguir el mismo canal dos veces</td><td>Canales de periodistas</td><td>RF-08</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Usuario autenticado"</td><td>Simplemente seleccionar un Canal que ya este siguiendo</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7. Ingresar al canal que ya está siguiendo<br>
+8. Intentar seguir nuevamente el mismo canal"</td><td>No permite duplicidad, el registro en BD sigue siendo único y la UI no cambia</td><td>No le permite volver a seguir al mismo canal que ya esta siguiendo</td><td>Pass</td></tr>
+
+<tr><td>TC-5</td><td>Validar que se muestren correctamente los canales que sigue el usuario</td><td>Canales de periodistas</td><td>RF-08</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Usuario autenticado"</td><td>El usuario ya tiene que seguir dos canales almenos</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7. Ir a la sección Mis canales seguidos<br>
+8.Revisar en la lista de UI y en BD"</td><td>Se listan exactamente los mismos canales que aparecen en BD como seguidos por el usuario</td><td>Aparece solo los canales que esta siguiendo el usuario</td><td>Pass</td></tr>
+
+<tr><td>TC-6</td><td>Validar que no se pueda seguir un canal sin estar autenticado</td><td>Canales de periodistas</td><td>RF-08</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Usuario no autenticado"</td><td>Simplemente seleccionar un Canal </td><td>"1. Ingresar al link de la aplicación<br>
+2.Acceder al perfil del canal sin login<br>
+3. Ingresar a un canal<br>
+4. Intentar hacer clic en “Seguir”<br>
+5. Verificar respuesta del sistema"</td><td>Se le muestra al usuario que primero debe registrarse en al aplicacion</td><td>Se puede ver el mensaje que necesito hacer primero el log in en la aplicacion </td><td>Pass</td></tr>
+
+</tbody>
+</table>
+
+| Funcionalidad |Creación de noticias por periodistas |
+|---------------|--------------------------------------------------|
+<table>
+<colgroup>
+  <col style="width:4%">
+  <col style="width:10%">
+  <col style="width:10%">
+  <col style="width:10%">
+  <col style="width:12%">
+  <col style="width:12%">
+  <col style="width:36%"> <!-- PASOS más ancho -->
+  <col style="width:8%">
+  <col style="width:8%">
+  <col style="width:4%">
+</colgroup>
+<thead>
+<tr>
+<th>ID</th>
+<th>Nombre</th>
+<th>Módulo</th>
+<th>Requerimiento Funcional</th>
+<th>Precondiciones</th>
+<th>Datos de entrada</th>
+<th>Pasos .........................................................</th>
+<th>Resultado esperado</th>
+<th>Resultado obtenido</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody>
+
+<tr><td>TC-1</td><td>Validar creación de noticia con todos los campos obligatorios</td><td>Publicación de noticias</td><td>RF-09</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Periodista autenticado y con un canal existente"</td><td>"  Titulo: Crisis ambiental en la región<br>
+  Descripcion corta: Crisis ambiental en la región<br>
+  Contenido:El río principal muestra altos niveles de contaminación...<br>
+  Fecha de publicacion: ""2025-03-21"",<br>
+  Imagen de la noticia: Imagen png o jpg<br>
+  Categoria: Social"</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Clickear el botón de ""Iniciar Sesion""<br>
+6.Ingresar al canal de periodista<br>
+7. ir a la seccion crear noticia<br>
+8. Crear noticia con datos de entrada.<br>
+9. Publicar la noticia."</td><td>La noticia aparece publicada en el canal, visible para usuarios seguidores.</td><td>La noticia esta en el canal del periodista</td><td>Pass</td></tr>
+
+<tr><td>TC-2</td><td>Validar que no se permita crear noticia sin título</td><td>Publicación de noticias</td><td>RF-09</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Periodista autenticado y con un canal existente"</td><td>"  Titulo: vacio<br>
+  Descripcion corta: Crisis ambiental en la región<br>
+  Contenido:El río principal muestra altos niveles de contaminación...<br>
+  Fecha de publicacion: ""2025-03-21"",<br>
+  Imagen de la noticia: Imagen png o jpg<br>
+  Categoria: Social"</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Clickear el botón de ""Iniciar Sesion""<br>
+6.Ingresar al canal de periodista<br>
+7. ir a la seccion crear noticia<br>
+8. Crear noticia con datos de entrada.<br>
+9. Publicar la noticia."</td><td>Se muestra mensaje de error indicando que el título es obligatorio. La noticia no se guarda.</td><td>El periodista no puede publicar la noticia porque le falta un campo valido</td><td>Pass</td></tr>
+
+<tr><td>TC-3</td><td>Validar que no se permita crear noticia sin contenido</td><td>Publicación de noticias</td><td>RF-09</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Periodista autenticado y con un canal existente"</td><td>"  Titulo: Crisis ambiental en la región<br>
+  Descripcion corta: Crisis ambiental en la región<br>
+  Contenido: vacio<br>
+  Fecha de publicacion: ""2025-03-21"",<br>
+  Imagen de la noticia: Imagen png o jpg<br>
+  Categoria: Social"</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Clickear el botón de ""Iniciar Sesion""<br>
+6.Ingresar al canal de periodista<br>
+7. ir a la seccion crear noticia<br>
+8. Crear noticia con datos de entrada.<br>
+9. Publicar la noticia."</td><td>Se muestra mensaje de error indicando que el contenido es obligatorio. La noticia no se guarda.</td><td>El periodista no puede publicar la noticia porque le falta un campo valido</td><td>Pass</td></tr>
+
+<tr><td>TC-4</td><td>Validar persistencia de la noticia en base de datos</td><td>Publicación de noticias</td><td>RF-09</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Periodista autenticado y con un canal existente"</td><td>"  Titulo: Crisis ambiental en la región<br>
+  Descripcion corta: Crisis ambiental en la región<br>
+  Contenido:El río principal muestra altos niveles de contaminación...<br>
+  Fecha de publicacion: ""2025-03-21"",<br>
+  Imagen de la noticia: Imagen png o jpg<br>
+  Categoria: Social"</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Clickear el botón de ""Iniciar Sesion""<br>
+6.Ingresar al canal de periodista<br>
+7. ir a la seccion crear noticia<br>
+8. Crear noticia con datos de entrada.<br>
+9. Publicar la noticia."</td><td>Los campos de la noticia se almacenan correctamente en la tabla de noticias.</td><td>Si se guarda correctamente en la base de datos la noticia</td><td>Pass</td></tr>
+
+<tr><td>TC-5</td><td>Validar restricción de longitud máxima en el título</td><td>Publicación de noticias</td><td>RF-09</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Periodista autenticado y con un canal existente"</td><td>"  Titulo: Crisis ambiental en la región de toda bolivia por que si no lo calculamos no lo sabremos<br>
+  Descripcion corta: Crisis ambiental en la región<br>
+  Contenido:El río principal muestra altos niveles de contaminación...<br>
+  Fecha de publicacion: ""2025-03-21"",<br>
+  Imagen de la noticia: Imagen png o jpg<br>
+  Categoria: Social"</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7.Ingresar al canal de periodista<br>
+8. ir a la seccion crear noticia<br>
+9. Crear noticia con datos de entrada.<br>
+10. Publicar la noticia."</td><td>El sistema rechaza la creación y muestra un mensaje de error de validación</td><td>Se le indica al periodista que hay un limite de caracteres</td><td>Pass</td></tr>
+
+<tr><td>TC-6</td><td>Validar que la noticia creada se indexe correctamente en el servicio de ElasticSearch</td><td>Publicación de noticias</td><td>RF-09</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Periodista autenticado y con un canal existente"</td><td>"  Titulo: Crisis ambiental en la región <br>
+  Descripcion corta: Crisis ambiental en la región<br>
+  Contenido:El río principal muestra altos niveles de contaminación...<br>
+  Fecha de publicacion: ""2025-03-21"",<br>
+  Imagen de la noticia: Imagen png o jpg<br>
+  Categoria: Social"</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7.Ingresar al canal de periodista<br>
+8. ir a la seccion crear noticia<br>
+9. Crear noticia con datos de entrada.<br>
+10. Publicar la noticia.<br>
+11. ealizar una búsqueda en ElasticSearch por título o contenido de la noticia"</td><td>La noticia se indexa exitosamente en ElasticSearch y puede recuperarse en búsquedas</td><td>Por medio de ElasticSearch si se encuentra ala noticia acabada de publicar</td><td>Pass</td></tr>
+
+<tr><td>TC-7</td><td>Validar que una noticia con fecha futura no aparezca publicada</td><td>Publicación de noticias</td><td>RF-09</td><td>"- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>- Periodista autenticado y con un canal existente"</td><td>"  Titulo: Crisis ambiental en la región <br>
+  Descripcion corta: Crisis ambiental en la región<br>
+  Contenido:El río principal muestra altos niveles de contaminación...<br>
+  Fecha de publicacion: ""2026-03-21"",<br>
+  Imagen de la noticia: Imagen png o jpg<br>
+  Categoria: Social"</td><td>"1. Ingresar al link de la aplicación<br>
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>
+3. En la pagina dirigirse al botón ""log in""<br>
+4. Se mostrará el formulario de registro<br>
+5. Ingresar los datos de entrada<br>
+6. Clickear el botón de ""Iniciar Sesion""<br>
+7.Ingresar al canal de periodista<br>
+8. ir a la seccion crear noticia<br>
+9. Crear noticia con datos de entrada.<br>
+10. Publicar la noticia.<br>
+11. ealizar una búsqueda en ElasticSearch por título o contenido de la noticia"</td><td>Se le indica que la noticia no puede ser publicada mas alla de la fecha actual</td><td>Se le muestra el error al periodista</td><td>Pass</td></tr>
+
+</tbody>
+</table>
+
+| Funcionalidad | Validación ética de noticias con IA |
+|---------------|--------------------------------------------------|
+
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Nombre</th>
+<th>Módulo</th>
+<th>Requerimiento Funcional</th>
+<th>Precondiciones</th>
+<th>Datos de entrada</th>
+<th style="width:120%">Pasos ..........................................................................</th>
+<th>Resultado esperado</th>
+<th>Resultado obtenido</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td>TC-1</td>
+<td>Validar que una noticia cumpla criterios éticos y sea aprobada por la IA</td>
+<td>Publicación de noticias</td>
+<td>RF-10</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Periodista autenticado y con un canal existente
+-Noticia lista para al publicacion "</td>
+<td>"  Titulo: Crisis ambiental en la región
+  Descripcion corta: Crisis ambiental en la región
+  Contenido: Noticia con lenguaje ofensivo
+  Fecha de publicacion: ""2025-03-21"",
+  Imagen de la noticia: Imagen png o jpg
+  Categoria: Social"</td>
+<td style="width:120%">"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.Ingresar al canal de periodista
+8. ir a la seccion crear noticia
+9. Crear noticia con datos de entrada.
+10. Crear noticia con contenido válido y objetivo
+11. Enviar noticia al servicio de validación ética con IA
+12. Revisar el resultado de la validación"</td>
+<td>La IA aprueba la noticia sin observaciones</td>
+<td>El agente de inteligencia artificial deja publicar la noticia sin ninguna observacion </td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-2</td>
+<td>Validar que la IA rechace noticia con insultos o lenguaje discriminatorio</td>
+<td>Publicación de noticias</td>
+<td>RF-10</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Periodista autenticado y con un canal existente
+-Noticia lista para al publicacion "</td>
+<td>"  Titulo: Crisis ambiental en la región
+  Descripcion corta: Crisis ambiental en la región
+  Contenido: Noticia con lenguaje ofensivo
+  Fecha de publicacion: ""2025-03-21"",
+  Imagen de la noticia: Imagen png o jpg
+  Categoria: Social"</td>
+<td style="width:120%">"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.Ingresar al canal de periodista
+8. ir a la seccion crear noticia
+9. Crear noticia con datos de entrada.
+10. Crear noticia con contenido válido y objetivo
+11. Enviar noticia al servicio de validación ética con IA
+12. Revisar el resultado de la validación"</td>
+<td>La IA rechaza la noticia e informa las razones éticas del rechazo</td>
+<td>El periodista ve las normativas que incumplio su noticia y las razones</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-3</td>
+<td>Validar que la IA detecte sesgo político en una noticia</td>
+<td>Publicación de noticias</td>
+<td>RF-10</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Periodista autenticado y con un canal existente
+-Noticia lista para al publicacion "</td>
+<td>"  Titulo: Crisis ambiental en la región
+  Descripcion corta: Crisis ambiental en la región
+  Contenido: Noticia con inclinación política evidente
+  Fecha de publicacion: ""2025-03-21"",
+  Imagen de la noticia: Imagen png o jpg
+  Categoria: Social"</td>
+<td style="width:120%">"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.Ingresar al canal de periodista
+8. ir a la seccion crear noticia
+9. Crear noticia con datos de entrada.
+10. Crear noticia con contenido válido y objetivo
+11. Enviar noticia al servicio de validación ética con IA
+12. Revisar el resultado de la validación"</td>
+<td>La IA marca la noticia como sesgada y solicita correcciones</td>
+<td>El periodista ve las normativas que incumplio su noticia y las razones</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-4</td>
+<td>Validar que la IA no procese noticias vacías</td>
+<td>Publicación de noticias</td>
+<td>RF-10</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Periodista autenticado y con un canal existente
+-Noticia lista para al publicacion "</td>
+<td>"  Titulo: Crisis ambiental en la región
+  Descripcion corta: Crisis ambiental en la región
+  Contenido: vacio
+  Fecha de publicacion: ""2025-03-21"",
+  Imagen de la noticia: Imagen png o jpg
+  Categoria: Social"</td>
+<td style="width:120%">"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.Ingresar al canal de periodista
+8. ir a la seccion crear noticia
+9. Crear noticia con datos de entrada.
+10. Crear noticia con contenido válido y objetivo
+11. Enviar noticia al servicio de validación ética con IA
+12. Revisar el resultado de la validación"</td>
+<td>La IA rechaza la noticia y el sistema muestra error de falta de contenido</td>
+<td>Se le informa al periodista que el contenido esta vacio</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-5</td>
+<td>Verificar que al rechazar una noticia, se notifique automáticamente al periodista con las razones.</td>
+<td>Publicación de noticias</td>
+<td>RF-10</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Periodista autenticado y con un canal existente"</td>
+<td>"  Titulo: Crisis ambiental en la región
+  Descripcion corta: Crisis ambiental en la región
+  Contenido: Noticia con normativas incumplidas
+  Fecha de publicacion: ""2025-03-21"",
+  Imagen de la noticia: Imagen png o jpg
+  Categoria: Social"</td>
+<td style="width:120%">"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.Ingresar al canal de periodista
+8. ir a la seccion crear noticia
+9. Crear noticia con datos de entrada.
+10. Crear noticia con contenido válido y objetivo
+11. Enviar noticia al servicio de validación ética con IA
+12. Revisar el resultado de la validación"</td>
+<td>El periodista recibe un mensaje con la justificación del rechazo.</td>
+<td>El periodista ve las normativas que incumplio su noticia y las razones</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-6</td>
+<td>Noticia con múltiples incumplimientos se guarda con estado "Rejected"</td>
+<td>Publicación de noticias</td>
+<td>RF-10</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Periodista autenticado y con un canal existente"</td>
+<td>"  Titulo: Crisis ambiental en la región
+  Descripcion corta: Crisis ambiental en la región
+  Contenido: Noticia con normativas incumplidas
+  Fecha de publicacion: ""2025-03-21"",
+  Imagen de la noticia: Imagen png o jpg
+  Categoria: Social"</td>
+<td style="width:120%">"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.Ingresar al canal de periodista
+8. ir a la seccion crear noticia
+9. Crear noticia con datos de entrada.
+10. Crear noticia con contenido válido y objetivo
+11. Enviar noticia al servicio de validación ética con IA
+12. Revisar el resultado de la validación"</td>
+<td>La noticia se registra en la base de datos con estado Rejected.</td>
+<td>La noticia es guardada en la base de datos pero como estado Rejected</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-7</td>
+<td>Verificar que solo se muestren en la aplicación las noticias con estado "approved" después de la validación de la IA.</td>
+<td>Publicación de noticias</td>
+<td>RF-10</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Periodista autenticado y con un canal existente"</td>
+<td>"  Titulo: Crisis ambiental en la región
+  Descripcion corta: Crisis ambiental en la región
+  Contenido:El río principal muestra altos niveles de contaminación...
+  Fecha de publicacion: ""2025-03-21"",
+  Imagen de la noticia: Imagen png o jpg
+  Categoria: Social"</td>
+<td style="width:120%">"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.Ingresar al canal de periodista
+8. ir a la seccion crear noticia
+9. Crear noticia con datos de entrada.
+10. Crear noticia con contenido válido y objetivo
+11. Enviar noticia al servicio de validación ética con IA
+12. Revisar el resultado de la validación"</td>
+<td>"El usuario solo ve noticias con estado approved.
+Noticias en estado pending o rejected no deben mostrarse en la aplicación. "</td>
+<td>El usuario solo ve noticias aprobadas por la IA</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-8</td>
+<td>Validación de recomendaciones éticas por violación de derechos humanos</td>
+<td>Publicación de noticias</td>
+<td>RF-10</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Periodista autenticado y con un canal existente"</td>
+<td>"  Titulo: Noticia que informa sobre represión violenta contra manifestantes.
+  Descripcion corta: Crisis ambiental en la región
+  Contenido:El río principal muestra altos niveles de contaminación...
+  Fecha de publicacion: ""2025-03-21"",
+  Imagen de la noticia: Imagen png o jpg
+  Categoria: Social"</td>
+<td style="width:120%">"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.Ingresar al canal de periodista
+8. ir a la seccion crear noticia
+9. Crear noticia con datos de entrada.
+10. Cargar noticia en el sistema.
+11. IA analiza el contenido y detecta la violación ética.
+12 IA genera lista de recomendaciones."</td>
+<td>La IA debe recomendar como mejorar la noticia acorde con  las eticas que este no cumplio</td>
+<td>El periodista ve las recomendaciones de como mejorar la noticia</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-9</td>
+<td>Validación de recomendaciones éticas por manipulación de información</td>
+<td>Publicación de noticias</td>
+<td>RF-10</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Periodista autenticado y con un canal existente"</td>
+<td>"  Titulo: Noticia con información comprobada como falsa o sesgada.
+  Descripcion corta: Crisis ambiental en la región
+  Contenido:El río principal muestra altos niveles de contaminación...
+  Fecha de publicacion: ""2025-03-21"",
+  Imagen de la noticia: Imagen png o jpg
+  Categoria: Social"</td>
+<td style="width:120%">"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.Ingresar al canal de periodista
+8. ir a la seccion crear noticia
+9. Crear noticia con datos de entrada.
+10. Cargar noticia en el sistema.
+11. IA analiza el contenido y detecta la violación ética.
+12 IA genera lista de recomendaciones."</td>
+<td>La IA debe identificar y recomendar como mejorar la noticia acorde con  las eticas que este no cumplio</td>
+<td>El periodista ve las recomendaciones de como mejorar la noticia para que no sea falsa</td>
+<td>Pass</td>
+</tr>
+
+</tbody>
+</table>
+
+| Funcionalidad | Registro de vistas de publicaciones |
+|---------------|--------------------------------------------------|
+
+<table border="1" style="border-collapse: collapse; width: 100%;">
+<thead>
+<tr>
+<th>ID</th>
+<th>Nombre</th>
+<th>Módulo</th>
+<th>Requerimiento Funcional</th>
+<th>Precondiciones</th>
+<th>Datos de entrada</th>
+<th style="width: 1200px;">Pasos ..........................................................................</th>
+<th>Resultado esperado</th>
+<th>Resultado obtenido</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td>TC-1</td>
+<td>Validar que una vista de publicación se registre correctamente</td>
+<td>Publicación de noticias</td>
+<td>RF-11</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario autenticado"</td>
+<td>"ID de publicación 
+ID del usuario "</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.Usuario accede a la publicación de una noticia desde la aplicación.
+8. Se detecta la visualización.
+9. Verificar en la base de datos el registro de la vista."</td>
+<td>Se genera un registro en la BD indicando UsuarioID, PublicacionID y fecha/hora de la vista.</td>
+<td>El contador de la visita es aumentado en la noticia</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-2</td>
+<td>Validar que no se registre vistas de usuarios no autenticados.</td>
+<td>Publicación de noticias</td>
+<td>RF-11</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario no autenticado"</td>
+<td>"ID de publicación 
+"</td>
+<td>"1. Ingresar al link de la aplicación
+2. Visitar una noticia
+"</td>
+<td>La vista no se registra</td>
+<td>La visita no se guarda en la base de datos</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-3</td>
+<td>Validar que múltiples vistas de la misma publicación por un usuario se registren correctamente</td>
+<td>Publicación de noticias</td>
+<td>RF-11</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario no autenticado"</td>
+<td>"ID de publicación 
+ID del usuario "</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.Usuario accede a la publicación de una noticia desde la aplicación.
+8. Se detecta la visualización.
+9. Verificar en la base de datos el registro de la vista."</td>
+<td>Se crean tres registros distintos con fecha y hora correspondientes.</td>
+<td>El contador de la visita es aumentado en la noticia y se guarda en la base de datos</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-4</td>
+<td>Validar que múltiples usuarios accediendo al mismo tiempo se registren correctamente</td>
+<td>Publicación de noticias</td>
+<td>RF-11</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario no autenticado"</td>
+<td>"ID de publicación 
+ID del usuario "</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.Usuario accede a la publicación de una noticia desde la aplicación.
+8. Se detecta la visualización.
+9. Verificar en la base de datos el registro de la vista."</td>
+<td>Cada vista se registra correctamente sin pérdida de datos.</td>
+<td>El contador de la visita es aumentado en la noticia y se guarda en la base de datos</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-5</td>
+<td>Validar que no se registre una vista en una publicación eliminada</td>
+<td>Publicación de noticias</td>
+<td>RF-11</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario autenticado"</td>
+<td>"ID de publicación 
+ID del usuario "</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.Usuario accede a la publicación de una noticia desde la aplicación.
+8. Se detecta la visualización.
+9. Verificar en la base de datos el registro de la vista."</td>
+<td>La vista no se registra; se muestra mensaje de error</td>
+<td>Se le muestra al usuario que la noticia no se encuentra</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-6</td>
+<td>Validar que un usuario que visualiza desde distintos dispositivos se registre correctamente</td>
+<td>Publicación de noticias</td>
+<td>RF-11</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario autenticado"</td>
+<td>"ID de publicación 
+ID del usuario "</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Clickear el botón de ""Iniciar Sesion""
+6.Usuario accede a la publicación de una noticia desde la aplicación.
+7. Se detecta la visualización.
+8. Verificar en la base de datos el registro de la vista."</td>
+<td>Se crean registros separados por cada dispositivo con fecha y hora correspondiente.</td>
+<td>El contador de la visita es aumentado en la noticia y se guarda en la base de datos</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-7</td>
+<td>Validar que las publicaciones recién creadas puedan registrar vistas inmediatamente</td>
+<td>Publicación de noticias</td>
+<td>RF-11</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario autenticado"</td>
+<td>"ID de publicación 
+ID del usuario "</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Clickear el botón de ""Iniciar Sesion""
+6.Usuario accede a la publicación de una noticia desde la aplicación.
+7. Se detecta la visualización.
+8. Verificar en la base de datos el registro de la vista."</td>
+<td>La vista se registra correctamente en la base de datos con fecha/hora actual.</td>
+<td>El contador de la visita es aumentado en la noticia y se guarda en la base de datos</td>
+<td>Pass</td>
+</tr>
+
+</tbody>
+</table>
+
+| Funcionalidad | Recomendaciones personalizadas de noticias con IA |
+|---------------|--------------------------------------------------|
+
+<table border="1" style="border-collapse: collapse; width: 100%;">
+<thead>
+<tr>
+<th>ID</th>
+<th>Nombre</th>
+<th>Módulo</th>
+<th>Requerimiento Funcional</th>
+<th>Precondiciones</th>
+<th>Datos de entrada</th>
+<th style="width: 1200px;">Pasos .....................................................................</th>
+<th>Resultado esperado</th>
+<th>Resultado obtenido</th>
+<th>Estado</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+<td>TC-1</td>
+<td>Validar que la IA recomiende noticias según el historial de búsquedas y visitas</td>
+<td>Recomendaciones y búsqueda de noticias</td>
+<td>RF-12</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario autenticado"</td>
+<td>"Email: gaston@gmail.com
+Password: Gaston123!"</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.La IA analiza el historial de noticias visitadas por el usuario.
+8. Mostrar recomendaciones personalizadas."</td>
+<td>La lista de noticias recomendadas corresponde a los intereses mostrados en el historial.</td>
+<td>El lector ve sus recomendaciones en el home page</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-2</td>
+<td>Validar recomendaciones para un usuario sin historial</td>
+<td>Recomendaciones y búsqueda de noticias</td>
+<td>RF-12</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario autenticado"</td>
+<td>"Email: gaston@gmail.com
+Password: Gaston123!"</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.La IA analiza el historial de noticias visitadas por el usuario.
+8. Mostrar recomendaciones personalizadas."</td>
+<td>La IA muestra noticias generales o populares hasta que haya historial suficiente para personalización.</td>
+<td>El lector ve las noticias mas populares hazta visitar noticias o tener un historial de noticias</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-3</td>
+<td>Validar que la IA priorice recomendaciones según noticias favoritas del usuario</td>
+<td>Recomendaciones y búsqueda de noticias</td>
+<td>RF-12</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario autenticado"</td>
+<td>"Email: gaston@gmail.com
+Password: Gaston123!"</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.La IA analiza el historial de noticias visitadas por el usuario.
+8. Mostrar recomendaciones personalizadas."</td>
+<td>>70% de noticias recomendadas corresponden a las noticias favoritas.</td>
+<td>El lector ve sus recomendaciones en el home page deacuerdo a sus gustos</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-4</td>
+<td>Validar que la IA adapte recomendaciones cuando el usuario cambia sus intereses</td>
+<td>Recomendaciones y búsqueda de noticias</td>
+<td>RF-12</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario autenticado"</td>
+<td>"Email: gaston@gmail.com
+Password: Gaston123!"</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.La IA analiza el historial de noticias visitadas por el usuario.
+8. Cambia su historias de busqueda y de visitas
+9. Mostrar recomendaciones personalizadas."</td>
+<td>La IA incorpora las nuevas preferencias y prioriza noticias deacuerso a sus intereces</td>
+<td>El lector ve sus recomendaciones en el home page deacuerdo a sus nuevos gustos</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-5</td>
+<td>Validar que la IA no recomiende noticias que el usuario ya haya leído</td>
+<td>Recomendaciones y búsqueda de noticias</td>
+<td>RF-12</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario autenticado"</td>
+<td>"Email: gaston@gmail.com
+Password: Gaston123!"</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.La IA analiza el historial de noticias visitadas por el usuario.
+8. Mostrar recomendaciones personalizadas."</td>
+<td>Ninguna de las noticias previamente vistas aparece en las recomendaciones.</td>
+<td>El lector ve sus recomendaciones en el home page deacuerdo a sus gustos</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-6</td>
+<td>Validar que la IA no recomiende noticias eliminadas</td>
+<td>Recomendaciones y búsqueda de noticias</td>
+<td>RF-12</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario autenticado"</td>
+<td>"Email: gaston@gmail.com
+Password: Gaston123!"</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.La IA analiza el historial de noticias visitadas por el usuario.
+8. Mostrar recomendaciones personalizadas.
+9. Verificar que las noticias eliminadas no aparecen en la lista recomendada."</td>
+<td>Noticias eliminadas son excluidas automáticamente de las recomendaciones.</td>
+<td>El lector ve sus recomendaciones en el home page deacuerdo a sus gustos , no recibe ninguna noticia eliminada como recomendacion</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-7</td>
+<td>Validar comportamiento de la aplicación cuando la IA de recomendaciones falla</td>
+<td>Recomendaciones y búsqueda de noticias</td>
+<td>RF-12</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario autenticado"</td>
+<td>"Email: gaston@gmail.com
+Password: Gaston123!"</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.La IA analiza el historial de noticias visitadas por el usuario.
+8. Mostrar recomendaciones personalizadas.
+9. Detectar fallo del servicio de IA."</td>
+<td>La aplicación muestra recomendaciones generales</td>
+<td>El lector ve noticias generales de las mas visitadas , mientras recibe nuevas recomendaciones</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-8</td>
+<td>Validar que las recomendaciones generadas por IA se guarden correctamente en la base de datos</td>
+<td>Recomendaciones y búsqueda de noticias</td>
+<td>RF-12</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario autenticado"</td>
+<td>"Email: gaston@gmail.com
+Password: Gaston123!"</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.La IA analiza el historial de noticias visitadas por el usuario.
+8.La IA genera recomendaciones personalizadas para el usuario.
+9. Guardar la lista de recomendaciones en la base de datos.
+10. Verificar registros en la tabla de recomendaciones."</td>
+<td>Las recomendaciones se almacenan correctamente con UsuarioID, IDs de noticias recomendadas y fecha/hora.</td>
+<td>Las secomendaciones se gaurda en la abse de datos  relacionado al usuario</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-9</td>
+<td>Validar que el backend entregue las recomendaciones almacenadas en la base de datos al front-end</td>
+<td>Recomendaciones y búsqueda de noticias</td>
+<td>RF-12</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario autenticado"</td>
+<td>"Email: gaston@gmail.com
+Password: Gaston123!"</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.La IA analiza el historial de noticias visitadas por el usuario.
+8.El backend consulta la base de datos y recupera las recomendaciones correspondientes.
+9. Mostrar la lista de recomendaciones en el front-end."</td>
+<td>El usuario ve las recomendaciones correctas basadas en lo almacenado en la base de datos, sin necesidad de recalcular con IA en tiempo real.</td>
+<td>El lector ve sus recomendaciones en el home page deacuerdo a sus gustos</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-10</td>
+<td>Validar cantidad mínima de recomendaciones</td>
+<td>Recomendaciones y búsqueda de noticias</td>
+<td>RF-12</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario autenticado"</td>
+<td>"Email: gaston@gmail.com
+Password: Gaston123!"</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.La IA analiza el historial de noticias visitadas por el usuario.
+8. Mostrar recomendaciones personalizadas."</td>
+<td>Se muestra al menos 10 noticias recomendadas.</td>
+<td>El lector ve como minimo 10 recomendaciones de noticias</td>
+<td>Pass</td>
+</tr>
+
+<tr>
+<td>TC-11</td>
+<td>Validar que no muestre menos de 10 recomendaciones</td>
+<td>Recomendaciones y búsqueda de noticias</td>
+<td>RF-12</td>
+<td>"- Tener el link a la aplicación
+- Estar registrado a la aplicación
+- Usuario autenticado"</td>
+<td>"Email: gaston@gmail.com
+Password: Gaston123!"</td>
+<td>"1. Ingresar al link de la aplicación
+2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse
+3. En la pagina dirigirse al botón ""log in""
+4. Se mostrará el formulario de registro
+5. Ingresar los datos de entrada
+6. Clickear el botón de ""Iniciar Sesion""
+7.La IA analiza el historial de noticias visitadas por el usuario.
+8. Mostrar recomendaciones personalizadas."</td>
+<td>Las recomendaciones nunca debe mostrar menos de 10 recomendaciones.</td>
+<td>El lector ve siempre 10 recomendaciones , aunque no todas se relacionan asus gustos pero ve 10</td>
+<td>Pass</td>
+</tr>
+
+</tbody>
+</table>
+
+| Funcionalidad | Búsqueda inteligente de noticias |
+|---------------|----------------------------------|
+
+| ID   | Nombre | Módulo | Requerimiento Funcional | Precondiciones | Datos de entrada | Pasos ....................................................... | Resultado esperado | Resultado obtenido | Estado |
+|------|--------|--------|--------------------------|----------------|------------------|-------|-------------------|-------------------|--------|
+| TC-1 | Validar que la búsqueda devuelva noticias que contengan la palabra clave exacta | Recomendaciones y búsqueda de noticias | RF-13 | Tener el link a la aplicación <br> Estar registrado a la aplicación | Palabra clave = "Elecciones" | 1. Ingresar al link de la aplicación <br> 2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse <br> 3. En la pagina dirigirse al botón "log in" <br> 4. Se mostrará el formulario de registro <br> 5. Clickear el botón de "Iniciar Sesion" <br> 6. Ingresar la palabra clave en el buscador <br> 7. Ejecutar búsqueda <br> 8. Revisar resultados | Todas las noticias que contienen la palabra "Elecciones" aparecen en los resultados | El lector ve las noticias de la búsqueda que realizó | Pass |
+| TC-2 | Validar que la búsqueda devuelva noticias que contengan la frase completa | Recomendaciones y búsqueda de noticias | RF-13 | Tener el link a la aplicación <br> Estar registrado a la aplicación | Frase = "Primer debate presidencial" | 1. Ingresar al link <br> 2. Ir al login <br> 3. Iniciar sesión <br> 4. Ingresar la frase <br> 5. Ejecutar búsqueda <br> 6. Revisar resultados | Noticias que contengan exactamente la frase aparecen | El lector ve las noticias de la búsqueda | Pass |
+| TC-3 | Validar que la búsqueda sugiera resultados correctos ante errores ortográficos | Recomendaciones y búsqueda de noticias | RF-13 | Tener el link a la aplicación <br> Estar registrado a la aplicación | Palabra mal escrita = "Elccions" | 1. Ingresar al sistema <br> 2. Buscar palabra <br> 3. Ejecutar búsqueda <br> 4. Revisar resultados | La búsqueda devuelve resultados correctos ("Elecciones") | El lector ve resultados corregidos | Pass |
+| TC-4 | Validar que la búsqueda ordene resultados por relevancia | Recomendaciones y búsqueda de noticias | RF-13 | Tener el link a la aplicación <br> Estar registrado a la aplicación | Palabra clave = "Economía" | 1. Ingresar al sistema <br> 2. Buscar palabra <br> 3. Ejecutar búsqueda <br> 4. Revisar resultados | Noticias más relevantes aparecen primero | Resultados ordenados por relevancia | Pass |
+| TC-5 | Validar que la búsqueda sea insensible a mayúsculas y minúsculas | Recomendaciones y búsqueda de noticias | RF-13 | Tener el link a la aplicación <br> Estar registrado a la aplicación | Palabra clave = "eLeCcioNeS" | 1. Ingresar <br> 2. Buscar palabra <br> 3. Ejecutar búsqueda <br> 4. Revisar resultados | Resultados sin importar mayúsculas/minúsculas | Funciona correctamente | Pass |
+| TC-6 | Validar que la búsqueda considere sinónimos | Recomendaciones y búsqueda de noticias | RF-13 | Tener el link a la aplicación <br> Estar registrado a la aplicación | Palabra clave = "Automóvil" | 1. Ingresar <br> 2. Buscar palabra <br> 3. Ejecutar búsqueda <br> 4. Revisar resultados | Incluye sinónimos como "Coche" o "Vehículo" | Resultados incluyen sinónimos | Passed After fix |
+| TC-7 | Validar comportamiento cuando no hay coincidencias | Recomendaciones y búsqueda de noticias | RF-13 | Tener el link a la aplicación <br> Estar registrado a la aplicación | Palabra clave = "XYZInexistente" | 1. Ingresar <br> 2. Buscar palabra <br> 3. Ejecutar búsqueda <br> 4. Revisar resultados | Muestra mensaje "No se encontraron noticias" | Mensaje mostrado correctamente | Pass |
+
+| Funcionalidad | Filtrado de noticias y canales por categorías o especialidades |
+|---------------|----------------------------------|
+
+| ID   | Nombre | Módulo | Requerimiento Funcional | Precondiciones | Datos de entrada | Pasos .................................................... | Resultado esperado | Resultado obtenido | Estado |
+|------|--------|--------|--------------------------|----------------|------------------|-------|-------------------|-------------------|--------|
+| TC-1 | Validar filtrado por una categoría específica | Recomendaciones y búsqueda de noticias | RF-14 | Tener el link a la aplicación <br> Estar registrado a la aplicación | Categoría = "Deportes" | 1. Ingresar al link de la aplicación <br> 2. En el home page dirigirse al header y buscar un botón para seleccionar la categoría <br> 3. Seleccionar la categoría "Deportes" <br> 4. Ejecutar la búsqueda <br> 5. Revisar resultados | Se muestran solo noticias y canales pertenecientes a "Deportes" | El lector ve solo noticias de deportes | Pass |
+| TC-2 | Validar comportamiento cuando no existen noticias en la categoría seleccionada | Recomendaciones y búsqueda de noticias | RF-14 | Tener el link a la aplicación <br> Estar registrado a la aplicación | Categoría = "Política" | 1. Ingresar al sistema <br> 2. Seleccionar categoría <br> 3. Ejecutar búsqueda <br> 4. Revisar resultados | No se muestran resultados y aparece mensaje "No se encontraron resultados" | Se indica que no hay noticias en esa categoría | Pass |
+| TC-3 | Validar limpieza del filtro de categorías | Recomendaciones y búsqueda de noticias | RF-14 | Tener el link a la aplicación <br> Estar registrado a la aplicación | Categoría = "Deportes", luego limpiar filtro | 1. Ingresar <br> 2. Seleccionar categoría <br> 3. Ejecutar búsqueda <br> 4. Revisar resultados <br> 5. Limpiar filtro <br> 6. Volver al home | Se muestran nuevamente todas las noticias sin filtro | El lector ve todas las noticias sin filtrado | Pass |
+| TC-4 | Validar filtrado de canales por especialidad única | Recomendaciones y búsqueda de noticias | RF-14 | Tener el link a la aplicación <br> Estar registrado a la aplicación | Especialidad = "Opinion" | 1. Ingresar <br> 2. Seleccionar especialidad <br> 3. Ejecutar búsqueda <br> 4. Revisar resultados | Solo se muestran canales de la especialidad seleccionada | El lector ve canales de tipo Opinion | Pass |
+| TC-5 | Validar comportamiento cuando se selecciona una especialidad inexistente | Recomendaciones y búsqueda de noticias | RF-14 | Tener el link a la aplicación <br> Estar registrado a la aplicación | Especialidad = "Comida" | 1. Ingresar <br> 2. Seleccionar especialidad <br> 3. Ejecutar búsqueda <br> 4. Revisar resultados | No se muestran resultados y aparece mensaje "No se encontraron canales" | Se muestra mensaje de especialidad inexistente | Pass |
+| TC-6 | Validar que se mantenga el filtro aplicado tras actualizar la página | Recomendaciones y búsqueda de noticias | RF-14 | Tener el link a la aplicación <br> Estar registrado a la aplicación | Especialidad = "Opinion" | 1. Ingresar <br> 2. Seleccionar especialidad <br> 3. Ejecutar búsqueda <br> 4. Actualizar página <br> 5. Revisar resultados | El filtro se mantiene activo tras recargar | El lector sigue viendo resultados filtrados | Pass |
+| TC-7 | Validar filtrado por especialidad mostrando noticias relacionadas y top de noticias populares | Recomendaciones y búsqueda de noticias | RF-14 | Tener el link a la aplicación <br> Estar registrado a la aplicación | Especialidad = "Tecnología" | 1. Ingresar <br> 2. Seleccionar especialidad <br> 3. Ejecutar búsqueda <br> 4. Revisar resultados | Se muestran noticias de "Tecnología" y adicionalmente un bloque de noticias populares | El lector ve noticias filtradas y top de populares | Pass |
+
+
+| Funcionalidad | Visualización de metricas de comentarios con ayuda de IA |
+|---------------|----------------------------------------------------------|
+
+
+## Funcionalidad: Métricas y análisis
+
+| ID | Nombre | Módulo | Requerimiento Funcional | Precondiciones | Datos de entrada | Pasos ..................................................... | Resultado esperado | Resultado obtenido | Estado |
+|----|--------|--------|--------------------------|----------------|------------------|-------|-------------------|-------------------|--------|
+| TC-1 | Validar generación de métricas básicas de comentarios | Métricas y análisis | RF-15 | "- Tener el link a la aplicación <br>- Estar registrado a la aplicación <br>- Tener el rol de periodista y tener un canal " | Conjunto de 20 comentarios en posts | "1. Ingresar al link de la aplicación <br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse <br>3. En la pagina dirigirse al botón ""log in"" <br>4. Se mostrará el formulario de registro <br>5. Ingresar los datos de entrada <br>6. Clickear el botón de ""Iniciar Sesion"" <br>7.Ingresar al canal de periodista <br>8. ir a la seccion Metricas" | El sistema muestra métricas como número total de comentarios y porcentaje de noticias mas solicitadas | El periodista ve las metricas generadas con l aIA en base al post de comentarios | Pass |
+| TC-2 | Verificar análisis de sentimiento en comentarios | Métricas y análisis | RF-15 | "- Tener el link a la aplicación <br>- Estar registrado a la aplicación <br>- Tener el rol de periodista y tener un canal " | Conjunto de 20 comentarios en posts | "1. Ingresar al link de la aplicación <br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse <br>3. En la pagina dirigirse al botón ""log in"" <br>4. Se mostrará el formulario de registro <br>5. Ingresar los datos de entrada <br>6. Clickear el botón de ""Iniciar Sesion"" <br>7.Ingresar al canal de periodista <br>8. ir a la seccion Metricas" | El agente de IA clasifica comentarios en positivo, negativo y neutro, mostrando | El agente de IA evalua cada comenatrio e identifica si el comentario suena positivo o no | Pass |
+| TC-3 | Validar detección de tendencias en comentarios | Métricas y análisis | RF-15 | "- Tener el link a la aplicación <br>- Estar registrado a la aplicación <br>- Tener el rol de periodista y tener un canal " | Conjunto de 20 comentarios en posts | "1. Ingresar al link de la aplicación <br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse <br>3. En la pagina dirigirse al botón ""log in"" <br>4. Se mostrará el formulario de registro <br>5. Ingresar los datos de entrada <br>6. Clickear el botón de ""Iniciar Sesion"" <br>7.Ingresar al canal de periodista <br>8. ir a la seccion Metricas" | La IA detecta “servicio” como palabra frecuente y la resalta en la nube de palabras/tendencias. | El agente de IA evalua reconoce palabras repetidas y se le muestra al periodista | Pass |
+| TC-4 | Verificar visualización de métricas por canal de noticias | Métricas y análisis | RF-15 | "- Tener el link a la aplicación <br>- Estar registrado a la aplicación <br>- Tener el rol de periodista y tener un canal " | Conjunto de 20 comentarios en posts | "1. Ingresar al link de la aplicación <br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse <br>3. En la pagina dirigirse al botón ""log in"" <br>4. Se mostrará el formulario de registro <br>5. Ingresar los datos de entrada <br>6. Clickear el botón de ""Iniciar Sesion"" <br>7.Ingresar al canal de periodista <br>8. ir a la seccion Metricas" | Solo se muestran métricas de Canal A (cantidad, sentimiento, tendencias). | El periodista ce las metricas solo de su canal y no de otros canales | Pass |
+| TC-5 | Validar precisión de métricas cuando hay spam o comentarios irrelevantes | Métricas y análisis | RF-15 | "- Tener el link a la aplicación <br>- Estar registrado a la aplicación <br>- Tener el rol de periodista y tener un canal " | Conjunto de 20 comentarios en posts | "1. Ingresar al link de la aplicación <br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse <br>3. En la pagina dirigirse al botón ""log in"" <br>4. Se mostrará el formulario de registro <br>5. Ingresar los datos de entrada <br>6. Clickear el botón de ""Iniciar Sesion"" <br>7.Ingresar al canal de periodista <br>8. ir a la seccion Metricas" | El sistema calcula las métricas únicamente con los  comentarios válidos que ayuden al canal. | Se muestra en las metricas un porcentaje de otros señalando que hay un porcentaje de comentarios sin importancia | Pass |
+| TC-6 | Verificar que la IA genera un análisis de métricas dirigido al periodista | Métricas y análisis | RF-15 | "- Tener el link a la aplicación <br>- Estar registrado a la aplicación <br>- Tener el rol de periodista y tener un canal " | Conjunto de 20 comentarios en posts | "1. Ingresar al link de la aplicación <br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse <br>3. En la pagina dirigirse al botón ""log in"" <br>4. Se mostrará el formulario de registro <br>5. Ingresar los datos de entrada <br>6. Clickear el botón de ""Iniciar Sesion"" <br>7.Ingresar al canal de periodista <br>8. ir a la seccion Metricas" | El periodista recibe un resumen analítico generado por la IA que interpreta las métricas de comentarios y sugiere acciones relevantes. | El periodista ve un analicis de las metricas generadas por el agente de IA | Pass |
+| TC-7 | Detección de temas recurrentes en comentarios | Métricas y análisis | RF-15 | "- Tener el link a la aplicación <br>- Estar registrado a la aplicación <br>- Tener el rol de periodista y tener un canal " | Conjunto de 20 comentarios en posts | "1. Ingresar al link de la aplicación <br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse <br>3. En la pagina dirigirse al botón ""log in"" <br>4. Se mostrará el formulario de registro <br>5. Ingresar los datos de entrada <br>6. Clickear el botón de ""Iniciar Sesion"" <br>7.Ingresar al canal de periodista <br>8. ir a la seccion Metricas" | La IA genera una lista de los principales temas recurrentes en los comentarios, ordenados por frecuencia. | El periodista ve las metricas generadas con l aIA en base al post de comentarios | Pass |
+| TC-8 | Recomendaciones de mejora en la redacción | Métricas y análisis | RF-15 | "- Tener el link a la aplicación <br>- Estar registrado a la aplicación <br>- Tener el rol de periodista y tener un canal " | Conjunto de 20 comentarios en posts | "1. Ingresar al link de la aplicación <br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse <br>3. En la pagina dirigirse al botón ""log in"" <br>4. Se mostrará el formulario de registro <br>5. Ingresar los datos de entrada <br>6. Clickear el botón de ""Iniciar Sesion"" <br>7.Ingresar al canal de periodista <br>8. ir a la seccion Metricas" | La IA ofrece recomendaciones sobre estilo, claridad o enfoque de la redacción, fundamentadas en patrones de feedback de los usuarios. | El periodista ve un analicis de las metricas generadas por el agente de IA y le da un feedback  en base a los comentarios de los lectores | Pass |
+| TC-9 | Verificar que genera las métricas de las noticias más visitadas por los lectores. | Métricas y análisis | RF-15 | "- Tener el link a la aplicación <br>- Estar registrado a la aplicación <br>- Tener el rol de periodista y tener un canal " | TEner visitas en las noticias del su canal | "1. Ingresar al link de la aplicación <br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse <br>3. En la pagina dirigirse al botón ""log in"" <br>4. Se mostrará el formulario de registro <br>5. Ingresar los datos de entrada <br>6. Clickear el botón de ""Iniciar Sesion"" <br>7.Ingresar al canal de periodista <br>8. ir a la seccion Metricas" | Se presenta un listado con las noticias más visitadas en porcentaje y categorias. | El periodista ve las noticias mas visitadas por sus categorias | Pass |
+
+| Funcionalidad | Comentarios en canales de periodistas |
+|---------------|----------------------------------------------------------|
+| ID   | Nombre | Módulo | Requerimiento Funcional | Precondiciones | Datos de entrada | Pasos .......................................... | Resultado esperado | Resultado obtenido | Estado |
+|------|--------|--------|--------------------------|----------------|------------------|-------|--------------------|--------------------|--------|
+| TC-1 | Verificar que un usuario pueda publicar un comentario en el canal de un periodista. | Comentarios en noticias | RF-16 | "- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>" | Comentario = Este canal es uno de los mejores en noticias de politica y seguridad | "1. Ingresar al link de la aplicación<br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>3. En la pagina dirigirse al botón ""log in""<br>4. Se mostrará el formulario de registro<br>5. Clickear el botón de ""Iniciar Sesion""<br>6.Ingresar al canal de periodista<br>7. ir a la seccion de Post de comentarios<br>8. Escribir un comentario en el campo de texto.<br>9. Enviar el comentario." | El comentario se muestra en el canal inmediatamente con el nombre del usuario y la hora de publicación. | El usuario puede ver el comentario que publico | Pass |
+| TC-2 | Verificar que los comentarios que contengan lenguaje ofensivo o prohibido sean bloqueados | Comentarios en noticias | RF-16 | "- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>" | Comentario = Este canal es muy tonto | "1. Ingresar al link de la aplicación<br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>3. En la pagina dirigirse al botón ""log in""<br>4. Se mostrará el formulario de registro<br>5. Clickear el botón de ""Iniciar Sesion""<br>6.Ingresar al canal de periodista<br>7. ir a la seccion de Post de comentarios<br>8. Escribir un comentario en el campo de texto.<br>9. Enviar el comentario." | El comentario no se publica y el usuario recibe una notificación indicando que el contenido fue bloqueado por moderación. | El comentario no es publicado y se le avisa al usuario del porque no fue comentado | Pass |
+| TC-3 | Validar que un periodista pueda responder a un comentario dentro de su canal. | Comentarios en noticias | RF-16 | "- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>" | Comentario = Este canal es uno de los mejores en noticias de politica y seguridad | "1. Ingresar al link de la aplicación<br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>3. En la pagina dirigirse al botón ""log in""<br>4. Se mostrará el formulario de registro<br>5. Clickear el botón de ""Iniciar Sesion""<br>6.Ingresar al canal de periodista<br>7. ir a la seccion de Post de comentarios<br>8. Escribir un comentario en el campo de texto.<br>9. Enviar el comentario." | La respuesta se muestra como una réplica al comentario inicial, con el nombre del periodista. | El comentario es publicado y los lectores lo pueden ver | Pass |
+| TC-4 | Verificar que los comentarios dentro de un canal se muestren en orden cronológico. | Comentarios en noticias | RF-16 | "- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>" | Comentario = Este canal es uno de los mejores en noticias de politica y seguridad | "1. Ingresar al link de la aplicación<br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>3. En la pagina dirigirse al botón ""log in""<br>4. Se mostrará el formulario de registro<br>5. Clickear el botón de ""Iniciar Sesion""<br>6.Ingresar al canal de periodista<br>7. ir a la seccion de Post de comentarios<br>8. Escribir un comentario en el campo de texto.<br>9. Enviar el comentario." | Los comentarios deben mostrarse del más reciente al más antiguo | Los comentarios s emuestran en orden | Pass |
+| TC-5 | Validar que el periodista pueda eliminar comentarios en su canal. | Comentarios en noticias | RF-16 | "- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>" | Comentario = Este canal es uno de los mejores en noticias de politica y seguridad | "1. Ingresar al link de la aplicación<br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>3. En la pagina dirigirse al botón ""log in""<br>4. Se mostrará el formulario de registro<br>5. Clickear el botón de ""Iniciar Sesion""<br>6.Ingresar al canal de periodista<br>7. ir a la seccion de Post de comentarios<br>8. Escribir un comentario en el campo de texto.<br>9. Enviar el comentario." | El comentario desaparece del canal y no es visible para otros usuarios. | El comentario es eliminado | Pass |
+| TC-6 | Verificar la Publicación de subcomentario en un comentario existente | Comentarios en noticias | RF-16 | "- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>" | Texto del subcomentario: "Estoy de acuerdo con tu punto" | "1. Ingresar al link de la aplicación<br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>3. En la pagina dirigirse al botón ""log in""<br>4. Se mostrará el formulario de registro<br>5. Clickear el botón de ""Iniciar Sesion""<br>6.Ingresar al canal de periodista<br>7. ir a la seccion de Post de comentarios<br>8. Ubicar un comentario existente.<br>9. Escribir un subcomentario en el campo de respuesta.<br>10. Enviar subcomentario." | El subcomentario se muestra anidado bajo el comentario original con el nombre del usuario y hora de publicación. | El subcomentario es publicado y visible | Pass |
+| TC-7 | Verificar la respuesta a subcomentario (anidación de 2 niveles) | Comentarios en noticias | RF-16 | "- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>" | Texto: "Gracias por la aclaración" | "1. Ingresar al link de la aplicación<br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>3. En la pagina dirigirse al botón ""log in""<br>4. Se mostrará el formulario de registro<br>5. Clickear el botón de ""Iniciar Sesion""<br>6.Ingresar al canal de periodista<br>7. ir a la seccion de Post de comentarios<br>8. Ubicar un comentario existente.<br>9. Escribir un subcomentario en el campo de respuesta.<br>10. Enviar subcomentario." | La respuesta se anida correctamente debajo del subcomentario, manteniendo la jerarquía de conversación. | El subcomentario es publicado y visible | Pass |
+| TC-8 | Verificar que los subcomentarios que contengan lenguaje ofensivo o prohibido sean bloqueados | Comentarios en noticias | RF-16 | "- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>" | Comentario = Este canal es muy tonto | "1. Ingresar al link de la aplicación<br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>3. En la pagina dirigirse al botón ""log in""<br>4. Se mostrará el formulario de registro<br>5. Clickear el botón de ""Iniciar Sesion""<br>6.Ingresar al canal de periodista<br>7. ir a la seccion de Post de comentarios<br>8. Escribir un subcomentarios en el campo de texto.<br>9. Enviar el subcomentarios." | El subcomentarios no se publica y el usuario recibe una notificación indicando que el contenido fue bloqueado por moderación. | El subcomentarios no es publicado y se le avisa al usuario del porque no fue comentado | Pass |
+| TC-9 | Visualización de subcomentarios en orden cronológico | Comentarios en noticias | RF-16 | "- Tener el link a la aplicación<br>- Estar registrado a la aplicación<br>" | Texto: "Gracias por la aclaración" | "1. Ingresar al link de la aplicación<br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse<br>3. En la pagina dirigirse al botón ""log in""<br>4. Se mostrará el formulario de registro<br>5. Clickear el botón de ""Iniciar Sesion""<br>6.Ingresar al canal de periodista<br>7. ir a la seccion de Post de comentarios<br>8. Escribir un subcomentarios en el campo de texto.<br>9. Enviar el subcomentarios." | Los subcomentarios se muestran en orden cronológico correcto | Los sub comentarios se ven en orden cronologico de los mas nuevos a los ams antiguos | Pass |
+
+
