@@ -1476,8 +1476,6 @@ Password: Gaston123!"</td>
 |---------------|----------------------------------------------------------|
 
 
-## Funcionalidad: Métricas y análisis
-
 | ID | Nombre | Módulo | Requerimiento Funcional | Precondiciones | Datos de entrada | Pasos ..................................................... | Resultado esperado | Resultado obtenido | Estado |
 |----|--------|--------|--------------------------|----------------|------------------|-------|-------------------|-------------------|--------|
 | TC-1 | Validar generación de métricas básicas de comentarios | Métricas y análisis | RF-15 | "- Tener el link a la aplicación <br>- Estar registrado a la aplicación <br>- Tener el rol de periodista y tener un canal " | Conjunto de 20 comentarios en posts | "1. Ingresar al link de la aplicación <br>2. En el home page dirigirse al header y buscar un botón circular para registrarse o loguearse <br>3. En la pagina dirigirse al botón ""log in"" <br>4. Se mostrará el formulario de registro <br>5. Ingresar los datos de entrada <br>6. Clickear el botón de ""Iniciar Sesion"" <br>7.Ingresar al canal de periodista <br>8. ir a la seccion Metricas" | El sistema muestra métricas como número total de comentarios y porcentaje de noticias mas solicitadas | El periodista ve las metricas generadas con l aIA en base al post de comentarios | Pass |
